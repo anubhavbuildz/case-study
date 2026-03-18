@@ -5,6 +5,8 @@ I recommend using a **Git Flow based monthly release architecture**.
 
 ### 🔹 Branch Strategy
 
+![Git Flow Architecture](./gitflow.png)
+
 - **main**  
   Contains production-ready, stable code.
 
